@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="view-product.css">
+   
+</head>
+<body>
+  
+    <div class="nav">
+        <div class="search">
+            <a href="#">
+                <img src="icon/manu.png">
+            </a>
+            <h2> Company</h2>
+           
+        </div>
+        <div class="home">
+            <img src="logo/images (5).png">
+            <input type="search " placeholder="ស្វែងរក...">
+            <img src="icon/search.png">
+        </div>
+        <div class="user">
+            <div class="m">
+                <a href="#">
+                    <img src="icon/manu.webp">
+                </a>
+            </div>
+            <div class="c">
+                <a href="#">
+                    <img src="icon/chart.png">
+                </a>
+            </div>
+            <div class="s">
+                <button class="noti-btn" id="notiIcon">
+                    <img src="icon/sub.png" alt="Notification">
+                </button>
+            </div>
+            
+          
+            <div class="notification-container" id="notiBox">
+                <div class="notification unread" onclick="markAsRead(this)">
+                    <div class="dot"></div>
+                    <p>MN GAMER KH was live: "ARK Survival Mod Primal Fear 11"</p>
+                </div>
+                <div class="notification unread" onclick="markAsRead(this)">
+                    <div class="dot"></div>
+                    <p>Sovanachara Ny reacted to your video.</p>
+                </div>
+                <div class="notification unread" onclick="markAsRead(this)">
+                    <div class="dot"></div>
+                    <p>MN GAMER KH shared a reel: "អារម្មណ៍រីករាយ..."</p>
+                </div>
+                <div class="notification unread" onclick="markAsRead(this)">
+                    <div class="dot"></div>
+                    <p>MN GAMER KH shared a reel: "អារម្មណ៍រីករាយ..."</p>
+                </div>
+                <div class="notification unread" onclick="markAsRead(this)">
+                    <div class="dot"></div>
+                    <p>MN GAMER KH shared a reel: "អារម្មណ៍រីករាយ..."</p>
+                </div>
+            </div>
+            
+            <script>
+                // Function to show/hide notifications
+                document.getElementById("notiIcon").addEventListener("click", function() {
+                    var notiBox = document.getElementById("notiBox");
+                    notiBox.style.display = (notiBox.style.display === "block") ? "none" : "block";
+                });
+            
+                // Function to mark notifications as read
+                function markAsRead(element) {
+                    element.classList.remove('unread');
+                    element.classList.add('read');
+                }
+            </script>
+                
+            <div class="u">
+                <a href="profal.html">
+                    <img src="icon/user.png">
+                </a>
+            </div>
+           
+        </div>
+    </div>
+    <div class="main">
+        <div class="left">
+            <a href="#" class="box">
+                <img src="icon/home.png">
+                <h2>Home</h2>
+            </a>
+            <hr width="100%">
+            <h3>Entity</h3>
+            <a href="#" class="box">
+                <img src="icon/sport.png">
+                <h2>Sport</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/Electronics.png">
+                <h2>Electronics</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/drink.png">
+                <h2>Drink</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/car.png">
+                <h2>Cars</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/Motorcycle.png">
+                <h2>Motorcycle</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/Repair kit.png">
+                <h2>Repair kit</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/Ready to learn.png">
+                <h2>Ready learn</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/Shoes.png">
+                <h2>Shoes</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/Clothes.png">
+                <h2>Clothes</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/Bicycle.png">
+                <h2>Bicycle</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/Fruit.png">
+                <h2>Fruit</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/Lotion.png">
+                <h2>Lotion</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/advertising.png">
+                <h2>User Nmae</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+           
+            <a href="#" class="box">
+                <img src="icon/card.png">
+                <h2>Cards</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+           
+            <a href="#" class="box">
+                <img src="icon/cado.png">
+                <h2>Birthday</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+           
+            <a href="#" class="box">
+                <img src="icon/pade.png">
+                <h2>pages</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/save.png">
+                <h2>Saved</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/date.png">
+                <h2>Recent ad activity</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/pade.png">
+                <h2>User Nmae</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/pade.png">
+                <h2>User Nmae</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+
+            <hr width="100%">
+            <h2>Your shortcuts</h2>
+            <a href="#" class="box">
+                <img src="icon/pade.png">
+                <h2>User Nmae</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/pade.png">
+                <h2>User Nmae</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/pade.png">
+                <h2>User Nmae</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/pade.png">
+                <h2>User Nmae</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/pade.png">
+                <h2>User Nmae</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+            <a href="#" class="box">
+                <img src="icon/pade.png">
+                <h2>User Nmae</h2>
+                <div class="ho">
+                    <img src="icon/pint.png">
+                </div>
+            </a>
+           
+        </div>
+        <div class="right">
+          <div class="manu-scrol">
+                            <ul>
+                                <li>
+                                    <a href="index.html" class="hom">Home</a></li>
+                                <li>
+                                    <a href="product.html">Shop</a>
+                                    <div class="sub">
+                                        <ul>
+                                            <li><a href="product.html">product</a></li>
+                                            <li><a href="solution.html">Solution</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a href="#">Home</a>
+                                    <div class="sub">
+                                        <ul>
+                                            <li><a href="#">1</a></li>
+                                            <li><a href="#">1</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a href="#">Home</a>
+                                    <div class="sub">
+                                        <ul>
+                                            <li><a href="#">1</a></li>
+                                            <li><a href="#">1</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a href="#">Home</a>
+                                    <div class="sub">
+                                        <ul>
+                                            <li><a href="#">1</a></li>
+                                            <li><a href="#">1</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                <li>
+                                    <a href="#" class="hom1">Home</a>
+                                    <div class="sub">
+                                        <ul>
+                                            <li><a href="#">1</a></li>
+                                            <li><a href="#">1</a></li>
+                                        </ul>
+                                    </div>
+                                </li>
+                                
+                            </ul>
+                        </div>   
+                        <div class="main-view">
+                            <div class="view-main-left">
+                                <div class="product-view">
+                                    <img src="computer/1.jpg">
+                                </div>
+                                <div class="view-information">
+                                    <hr>
+                                    <h2>Toyota Alphard2024 VIP</h2>
+                                    <h4>AD ID: 11944922 • ភ្នំពេញ • 10h</h4>
+                                    <h5>$1000</h5>
+                                    <h3>ប្រភេទមេ :រថយន្ត និង យានយន្ត</h3>
+                                    <h3>បប្រភេទ :រថយន្តសម្រាប់លក់</h3>
+                                    <h3>ម៉ាក :Toyota</h3>
+                                    <h3>ម៉ូដែល :Alphard</h3>
+                                    <h3>ឆ្នាំ :2024</h3>
+                                    <h3>ប្រភេទពន្ធ :ក្រដាសពន្ធ</h3>
+                                    <h3>ប្រភេទតួរថយន្ត :MPV (Minivan)</h3>
+                                    <h3>Good Condition 100% call 0767777xxxចុចដើម្បីតេ(telegram)</h3>
+                                    <h3>ព័ត៌មានទំនាក់ទំនង: សូមកុំភ្លេចនិយាយថាអ្នកបានឃើញការផ្សព្វផ្សាយនេះនៅលើ ខ្មែរ២៤។</h3>
+                                    <h3>icon 0767777xxx ចុចដើម្បីតេ</h3>
+                                    <h3>icon 0767777xxx ចុចដើម្បីតេ</h3>
+                                    <hr>
+                                    <h3>ទីតាំង: #39E0 , St257, ទឹកល្អក់3 ,ទួលគោក​ រាជធានីភ្នំពេញ​​ ទឹកល្អក់ទី ៣, ទួលគោក, ភ្នំពេញ</h3>
+                                    <a href="https://www.google.com/maps/@30.4293163,-84.2942961,4120m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI1MDMxMi4wIKXMDSoJLDEwMjExNDU1SAFQAw%3D%3D" class="map">
+                                        <img src="advertising/11map.jpg">
+                                    </a>
+                                </div>
+                            </div>
+                        <div class="view-main-right">
+                            <h1>Dell Inspiron 5445 Ice Blue-AMD Ryzen™ 5 8540U-8GB-512GB SSD-14"FHD-4Cells-Win11 H-Office H&S 2Y</h1>
+                           <hr>
+                            <h2>- CPU: AMD Ryzen™ 5 8540U</h2>
+                            <h2>- OS: Window 11 Home SL License</h2>
+                            <h2>- Office: Home & Student 2024 License</h2>
+                            <h2>- RAM: 8GB DDR5 (5600B)</h2>
+                            <h2>- Storage: SSD 512GB M.2</h2>
+                            <h2>- Graphic: AMD Radeon™ Graphics</h2>
+                            <h2>- Battery: 4-cell integrated</h2>
+                            <h2>- Weight:  1.59 kg</h2>
+                            <h2>- Warranty: 2Years</h2>
+                            <h3>Price $1000</h3>
+                            <div class="add-to-chart-veiw">
+                                <a href="#" class="add-to-chart-in">
+                                    <h2>add to chart</h2>
+                                </a>
+                                <a href="#" class="add-to-chart-in">
+                                    <h2>buy now</h2>
+                                </a>
+                                
+                            </div>
+                            <div class="add-to-chart-veiw">
+                                <a href="#" class="add-to-chart-in-like">
+                                    <h2>add to wishlist</h2>
+                                </a>
+                                <a href="#" class="add-to-chart-in-like">
+                                    <h2>add to compare</h2>
+                                </a>
+                                
+                            </div>
+                            <div class="add-to-chart-veiw">
+                                <h2>Share&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h2>
+                                <a href="#" class="add-to-chart-in-like-share">
+                                    <img src="logo/messenger-1495274_1280.png">
+                                </a>
+                                <a href="#" class="add-to-chart-in-like-share">
+                                    <img src="logo/images (5).png">
+                                </a>
+                                
+                                <a href="#" class="add-to-chart-in-like-share">
+                                    <img src="logo/youbube.png">
+                                </a>
+                               
+                                
+                            </div>
+                            <p>www.simchril.@gmail.com</p>
+                        </div>
+                        </div>
+                        
+                        <div class="footer">
+                            <div class="p1">
+                                <ol>
+                                    <li>
+                                        <a href="#">
+                                            <h1>Information</h1>
+                                        </a>
+                                        <a href="#">
+                                            <h2>1.Contact & Address</h2>
+                                        </a>
+                                        <a href="#">
+                                            <h2>2.Installment (សេវាកម្មបង់រំលោះ)</h2>
+                                        </a>
+                                        <a href="#">
+                                            <h2>3.Brands</h2>
+                                        </a>
+                                        <a href="#">
+                                            <h2>4.Site Map</h2>
+                                        </a>
+                                    </li>
+                                </ol>
+                            </div>
+                            <div class="p1">
+                                <ol>
+                                    <li>
+                                        <a href="#">
+                                            <h1>Email Contacts</h1>
+                                        </a>
+                                        <a href="#">
+                                            <h2>1.product inquiry: 
+                                              <i>simchril@gmail.com</i> </h2>
+                                        </a>
+                                        <a href="#">
+                                            <h2>2.For marketing & corporate opportunity:
+                                               <i> goldonecomputer@gmail.com</i></h2>
+                                        </a>
+                                        <a href="#">
+                                            <h2>3.Brands</h2>
+                                        </a>
+                                    </li>
+                                </ol>
+                            </div>
+                            <div class="p1">
+                                <ol>
+                                    <li>
+                                        <a href="#">
+                                            <h1>Shop Address</h1>
+                                        </a>
+                                        <a href="#">
+                                            <h2><p>1.No. 405-407E0, Kampuchea Krom Blvd. (ST.128) Sangkat Phsar Depor 3, Khan Toul Kork, Phnom Penh, Cambodia.</p></h2>
+                                        </a>
+                                        <a href="#">
+                                            <h2>2.Sales & Service Contacts</h2>
+                                        </a>
+                                    </li>
+                                </ol>
+                            </div>
+                            <div class="p1">
+                                <ol>
+                                    <li>
+                                        <a href="#">
+                                            <h1> <abbr> Follow US</abbr></h1>
+                                        </a>
+                                        <div class="logo">
+                                            <img src="logo/images (5).png">
+                                            <img src="logo/chart.jpg">
+                                            <img src="logo/youbube.png">
+                                        </div>
+                                        
+                                    </li>
+                                </ol>
+                            </div>
+                        </div>
+                 
+        </div>
+        
+        
+    </div>
+</body>
+</html>

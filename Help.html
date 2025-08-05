@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Help System</title>
+    <link rel="stylesheet" href="Help.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Help Button (Fixed Position) -->
+    <button id="helpButton" class="help-button">
+        <i class="fas fa-question-circle"></i> Help
+    </button>
+
+    <!-- Help Modal -->
+    <div id="helpModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Help Center</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="help-sidebar">
+                    <div class="search-box">
+                        <input type="text" id="helpSearch" placeholder="Search help topics...">
+                        <button><i class="fas fa-search"></i></button>
+                    </div>
+                    <ul class="help-categories">
+                        <li class="active" data-category="getting-started">Getting Started</li>
+                        <li data-category="features">Features</li>
+                        <li data-category="troubleshooting">Troubleshooting</li>
+                        <li data-category="faq">FAQ</li>
+                    </ul>
+                </div>
+                <div class="help-content">
+                    <div id="getting-started" class="help-section active">
+                        <h3>Getting Started</h3>
+                        <div class="help-article">
+                            <h4>Welcome to Our Application</h4>
+                            <p>This guide will help you get started with our application. Follow these simple steps to begin...</p>
+                        </div>
+                        <div class="help-article">
+                            <h4>Creating Your Account</h4>
+                            <p>To create an account, click on the "Sign Up" button and fill in the required information...</p>
+                        </div>
+                    </div>
+                    
+                    <div id="features" class="help-section">
+                        <h3>Features</h3>
+                        <div class="help-article">
+                            <h4>Dashboard Overview</h4>
+                            <p>Your dashboard provides a comprehensive view of all your activities and metrics...</p>
+                        </div>
+                        <div class="help-article">
+                            <h4>Advanced Settings</h4>
+                            <p>Learn how to customize your experience with our advanced settings options...</p>
+                        </div>
+                    </div>
+                    
+                    <div id="troubleshooting" class="help-section">
+                        <h3>Troubleshooting</h3>
+                        <div class="help-article">
+                            <h4>Login Issues</h4>
+                            <p>If you're having trouble logging in, try resetting your password or checking your internet connection...</p>
+                        </div>
+                        <div class="help-article">
+                            <h4>Performance Problems</h4>
+                            <p>For slow performance, try clearing your browser cache or using a different browser...</p>
+                        </div>
+                    </div>
+                    
+                    <div id="faq" class="help-section">
+                        <h3>Frequently Asked Questions</h3>
+                        <div class="help-article">
+                            <h4>How do I reset my password?</h4>
+                            <p>Click on "Forgot Password" on the login page and follow the instructions sent to your email...</p>
+                        </div>
+                        <div class="help-article">
+                            <h4>Is there a mobile app available?</h4>
+                            <p>Yes, our mobile app is available on both iOS and Android platforms...</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="contact-support">Contact Support</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="Help.js"></script>
+</body>
+</html>

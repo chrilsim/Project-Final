@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  
+</head>
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+    input{
+        display: none;
+    }
+    .s{
+        width: 250px;
+        height: 1000px;
+        background-color: red;
+        position: fixed;
+        left: -250px;
+        transition: left 0.3s ease;
+    }
+    .conten{
+        width: 100%;
+        height: 100vh;
+        background-color: aqua;
+        position: fixed;
+        transition: margin-left 0.3s ease;
+    }
+    .box{
+        margin-top: 20px;
+        margin-left: 20px;
+        cursor: pointer;
+        border-radius: 4px;
+        padding: 5px;
+        z-index: 10;
+        background-color: blue;
+        width: 40px;
+        height: 40px;
+        position: fixed;
+    }
+    input:checked ~ .conten{
+        margin-left: 250px;
+        transition: margin-left 0.3s ease;
+    }
+    input:checked ~ .s{
+        left: 0;
+        transition: left 0.3s ease;
+    }
+    .lin1 {
+        margin-top: 6px;
+       
+        border-radius: 2px;
+        width: 100%;
+        height: 2px;
+        background-color: aqua;
+        margin-bottom: 5px;
+    }
+
+    .lin2 {
+        border-radius: 2px;
+        width: 100%;
+        height: 2px;
+        background-color: aqua;
+        margin-bottom: 5px;
+    }
+
+    .lin3 {
+        border-radius: 2px;
+        z-index: 1000;
+        width: 100%;
+        height: 2px;
+        background-color: aqua;
+    }
+    input:checked~label .lin1 {
+        transform: rotate(-45deg) translate(-5px, 6px) !important;
+    }
+   
+    input:checked~label .lin2 {
+        opacity: 0;
+    }
+
+    input:checked~label .lin3 {
+        transform: rotate(45deg) translate(-5px, -6px) !important;
+    }
+
+
+</style>
+
+<body>
+    <input type="checkbox" id="main">
+    <label for="main">
+        <div class="box">
+            <div class="lin1"></div>
+        <div class="lin2"></div>
+        <div class="lin3"></div>
+        </div>
+    </label>
+    <div class="s">
+        
+    </div>
+    <div class="conten">
+        
+    </div>
+</body>
+
+</html>

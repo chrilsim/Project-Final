@@ -1,0 +1,184 @@
+.view-main{
+    width: 100%;
+    height: 600px;
+    background-color: rgb(255, 255, 255);
+}
+.right{
+    overflow:scroll;
+}
+.view-main-left{
+    padding: 20px 30px 0px 30px;
+    overflow: scroll;
+    width: 600px;
+    height: 790px;
+ 
+}
+.view-main-right{margin-left: 20px;
+    width: 870px;
+    height: 790px;
+    padding: 10px;
+
+}
+.manu-scrol{
+    border-radius: 0;
+    width: 100%;
+    margin-left: 0;
+}
+.view-main-left::-webkit-scrollbar-thumb{
+    border: 1px solid white;
+    background-color: red;
+    border-radius: 20px;
+}
+.view-main-left::-webkit-scrollbar{
+    background-color: rgb(212, 212, 212);
+    width: 3px; /* កំណត់ទំហំផ្ដេក */
+    height: 0px; /* កំណត់ទំហំបញ្ឈរ */
+
+}
+.right::-webkit-scrollbar-thumb{
+    border: 1px solid white;
+    background-color: red;
+    border-radius: 20px;
+}
+.right::-webkit-scrollbar{
+    background-color: rgb(212, 212, 212);
+    width: 6px; /* កំណត់ទំហំផ្ដេក */
+    height: 0px; /* កំណត់ទំហំបញ្ឈរ */
+
+}
+.scroll{
+ height: 600px;
+}
+.right{
+    display: inline;
+}
+.main-view{
+    width: 100%;
+    height: 790px;
+    display: flex;
+    background-color: rgb(255, 255, 255);
+}
+.product-view{
+    border-radius: 8px;
+    overflow: hidden;
+    width: 100%;
+    height: 600px;
+
+}
+.product-view img{
+    width: 100%;
+    height: 600px;
+}
+.view-information{
+    padding: 10px;
+    width: 100%;
+    height: 950px;
+    background-color: rgb(255, 255, 255);
+}
+.view-information h2{
+    margin: 10px;
+    color: rgb(80, 81, 82);
+    font-family:khmer os battambang;
+    font-size: 20px;
+}
+.view-information h4{
+    font-family:khmer os battambang;
+    font-family: sans-serif;
+    font-size: 14px;
+    color: rgb(58, 59, 59);
+}
+.view-information h3{
+    font-family:Khmer OS System;
+    font-family: sans-serif;
+    font-size: 17px;
+    color: rgb(65, 66, 66);
+    line-height: 40px;
+}
+.view-information h5{
+    font-family:khmer os battambang;
+    font-family: sans-serif;
+    font-size: 17px;
+    color: rgb(235, 31, 4);
+    line-height: 40px;
+}
+.map{
+    width: 100%;
+    height: 250px;
+    background-color: aqua;
+}
+.map img{
+    width: 100%;
+    height: 250px;
+}
+.view-main-right h1{
+    margin-top: 10px;
+    font: 2em sans-serif;
+}
+.view-main-right h2{
+    color: rgb(51, 51, 49);
+    font-family: sans-serif;
+    line-height: 40px;
+    font-size: 20px;
+}
+.view-main-right h3{
+    margin-top: 10px;
+    color: rgb(252, 25, 25);
+    font-family: sans-serif;
+    line-height: 40px;
+    font-size: 30px;
+}
+.add-to-chart-veiw{
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    height: 50px;
+
+}
+.add-to-chart-in{
+
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-right: 10px;
+    width: 200px;
+    border-radius: 5px;
+    height: 50px;
+    background-color: rgb(73, 235, 122);
+}
+.add-to-chart-in h2{
+    text-transform: uppercase;
+ 
+}
+.add-to-chart-in:hover{
+    background-color: rgb(192, 224, 115);
+}
+.add-to-chart-in-like{
+
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-right: 10px;
+    width: 150px;
+    border-radius: 5px;
+    border: 1px solid rgb(178, 224, 71);
+    height: 40px;
+    background-color: rgb(246, 248, 247);
+}
+.add-to-chart-in-like h2{
+    font-size: 16px;
+    color: rgb(159, 236, 58);
+}
+.add-to-chart-in-like:hover{
+    background-color: rgb(95, 169, 233);
+}
+.add-to-chart-in-like-share{
+    width: 40px;
+    margin-right: 20px;
+    height: 40px;
+    background-color: rgb(247, 247, 247);
+}
+.add-to-chart-in-like-share img{
+    width: 40px;
+    height: 40px;
+
+}

@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saved Products</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f5f5f5;
+    padding: 20px;
+}
+
+.saved-products-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+}
+
+.saved-products-container h1 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.saved-products-container h1 i {
+    color: #e63946;
+    margin-right: 10px;
+}
+
+.saved-products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 20px;
+}
+
+.item-count {
+    color: #666;
+    font-size: 14px;
+}
+
+.clear-all-btn {
+    background: none;
+    border: none;
+    color: #666;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: underline;
+}
+
+.clear-all-btn:hover {
+    color: #333;
+}
+
+.saved-products-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.product-item {
+    display: flex;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 15px;
+    transition: transform 0.3s ease;
+}
+
+.product-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.product-image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-right: 15px;
+}
+
+.product-details {
+    flex: 1;
+}
+
+.product-title {
+    font-size: 16px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.product-price {
+    font-weight: bold;
+    color: #2a9d8f;
+    margin-bottom: 10px;
+}
+
+.product-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.move-to-cart-btn, .remove-btn {
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.move-to-cart-btn {
+    background-color: #2a9d8f;
+    color: white;
+    border: none;
+}
+
+.move-to-cart-btn:hover {
+    background-color: #21867a;
+}
+
+.remove-btn {
+    background: none;
+    border: 1px solid #ddd;
+    color: #666;
+}
+
+.remove-btn:hover {
+    background-color: #f8f8f8;
+}
+
+.saved-products-footer {
+    margin-top: 30px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+    text-align: right;
+}
+
+.move-to-cart-btn.footer-btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #e63946;
+}
+
+.move-to-cart-btn.footer-btn:hover {
+    background-color: #d62c3a;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 50px 0;
+    color: #666;
+}
+
+.empty-state i {
+    font-size: 50px;
+    color: #ddd;
+    margin-bottom: 20px;
+}
+
+.empty-state p {
+    margin-bottom: 20px;
+}
+
+.shop-now-btn {
+    padding: 10px 20px;
+    background-color: #2a9d8f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.shop-now-btn:hover {
+    background-color: #21867a;
+}
+
+@media (max-width: 768px) {
+    .saved-products-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .product-item {
+        flex-direction: column;
+    }
+    
+    .product-image {
+        width: 100%;
+        height: auto;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="saved-products-container">
+        <h1><i class="fas fa-heart"></i> Saved Items</h1>
+        
+        <div class="saved-products-header">
+            <span class="item-count">3 items saved</span>
+            <button class="clear-all-btn">Clear All</button>
+        </div>
+        
+        <div class="saved-products-list">
+            <!-- Product items will be dynamically inserted here -->
+        </div>
+        
+        <div class="saved-products-footer">
+            <button class="move-to-cart-btn">Move All to Cart</button>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+    // Sample product data - in a real app, this would come from an API or database
+    const savedProducts = [
+        {
+            id: 1,
+            title: "Wireless Bluetooth Headphones",
+            price: 89.99,
+            image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+        },
+        {
+            id: 2,
+            title: "Smart Watch with Fitness Tracker",
+            price: 129.99,
+            image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+        },
+        {
+            id: 3,
+            title: "Portable Bluetooth Speaker",
+            price: 45.50,
+            image: "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60"
+        }
+    ];
+
+    const savedProductsList = document.querySelector('.saved-products-list');
+    const itemCountElement = document.querySelector('.item-count');
+    const clearAllBtn = document.querySelector('.clear-all-btn');
+    const moveAllToCartBtn = document.querySelector('.move-to-cart-btn.footer-btn');
+
+    // Render saved products
+    function renderSavedProducts() {
+        if (savedProducts.length === 0) {
+            savedProductsList.innerHTML = `
+                <div class="empty-state">
+                    <i class="fas fa-heart-broken"></i>
+                    <h3>Your saved items list is empty</h3>
+                    <p>Save items you like to see them here</p>
+                    <button class="shop-now-btn">Shop Now</button>
+                </div>
+            `;
+            itemCountElement.textContent = "0 items saved";
+            return;
+        }
+
+        savedProductsList.innerHTML = '';
+        savedProducts.forEach(product => {
+            const productElement = document.createElement('div');
+            productElement.className = 'product-item';
+            productElement.innerHTML = `
+                <img src="${product.image}" alt="${product.title}" class="product-image">
+                <div class="product-details">
+                    <h3 class="product-title">${product.title}</h3>
+                    <div class="product-price">$${product.price.toFixed(2)}</div>
+                    <div class="product-actions">
+                        <button class="move-to-cart-btn" data-id="${product.id}">Move to Cart</button>
+                        <button class="remove-btn" data-id="${product.id}">Remove</button>
+                    </div>
+                </div>
+            `;
+            savedProductsList.appendChild(productElement);
+        });
+
+        itemCountElement.textContent = `${savedProducts.length} ${savedProducts.length === 1 ? 'item' : 'items'} saved`;
+    }
+
+    // Initialize the page
+    renderSavedProducts();
+
+    // Event delegation for buttons
+    savedProductsList.addEventListener('click', function(e) {
+        const target = e.target;
+        
+        if (target.classList.contains('remove-btn')) {
+            const productId = parseInt(target.getAttribute('data-id'));
+            removeProduct(productId);
+        }
+        
+        if (target.classList.contains('move-to-cart-btn')) {
+            const productId = parseInt(target.getAttribute('data-id'));
+            moveToCart(productId);
+        }
+    });
+
+    // Clear all button
+    clearAllBtn.addEventListener('click', function() {
+        if (savedProducts.length > 0) {
+            if (confirm('Are you sure you want to remove all saved items?')) {
+                savedProducts.length = 0; // Clear the array
+                renderSavedProducts();
+            }
+        }
+    });
+
+    // Move all to cart button
+    moveAllToCartBtn.addEventListener('click', function() {
+        if (savedProducts.length > 0) {
+            if (confirm('Move all saved items to cart?')) {
+                // In a real app, you would add these to the cart
+                alert(`${savedProducts.length} items moved to cart!`);
+                savedProducts.length = 0; // Clear the array
+                renderSavedProducts();
+            }
+        } else {
+            alert('No items to move to cart.');
+        }
+    });
+
+    // Shop now button (when empty state is shown)
+    document.addEventListener('click', function(e) {
+        if (e.target.classList.contains('shop-now-btn')) {
+            alert('Redirecting to shop page...');
+            // In a real app, you would navigate to the shop page
+        }
+    });
+
+    // Helper functions
+    function removeProduct(productId) {
+        const index = savedProducts.findIndex(p => p.id === productId);
+        if (index !== -1) {
+            savedProducts.splice(index, 1);
+            renderSavedProducts();
+        }
+    }
+
+    function moveToCart(productId) {
+        const product = savedProducts.find(p => p.id === productId);
+        if (product) {
+            // In a real app, you would add this product to the cart
+            alert(`"${product.title}" moved to cart!`);
+            removeProduct(productId);
+        }
+    }
+});
+    </script>
+</body>
+</html>
